@@ -242,8 +242,8 @@
     "URL": "https://cpsc.gov/Recalls/2027/BRIGHTZ-Recalls-StreamerBrightz-Lighted-Tassels-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries"
    },
    {
-    "ConsumerContact": "Capital Brands toll-free at 866-204-6110 from 8 a.m. to 5 p.m. ET Monday through Friday, email at CapitalBrands5077@sedgwick.com or online at www.600-900w-blenderrecall.expertinquiry.com or go to www.nutribullet.com and click on “Product Recalls” at the top of the page for more information. ",
-    "Description": "This recall involves Nutribullet 600 and 900 series blenders. The personal blenders come in a variety of colors and include a 600-watt or 900-watt motor. “Nutribullet” is printed on the front of the blender’s base and “600W” or “900W” is embossed on the underside. A full list of blender models with photographs included in this recall is available at www.600-900w-blenderrecall.expertinquiry.com.  ",
+    "ConsumerContact": "Capital Brands toll-free at 866-204-6110 from 8 a.m. to 5 p.m. ET Monday through Friday, email at CapitalBrands5077@sedgwick.com or online at www.600-900w-blenderrecall.expertinquiry.com or go to www.nutribullet.com and click on “Product Recalls” at the top of the page for more information.",
+    "Description": "This recall involves Nutribullet 600 and 900 series blenders. The personal blenders come in a variety of colors and include a 600-watt or 900-watt motor. “Nutribullet” is printed on the front of the blender’s base and “600W” or “900W” is embossed on the underside. A full list of blender models with photographs included in this recall is available at www.600-900w-blenderrecall.expertinquiry.com.",
     "Distributors": [],
     "Hazards": [
      {
@@ -269,7 +269,7 @@
     "Importers": [],
     "Inconjunctions": [
      {
-      "URL": "https://recalls-rappels.canada.ca/en/alert-recall/nutribullet-600-and-900-series-personal-blending-cups-recalled-due-burn-and-0"
+      "URL": "https://recalls-rappels.canada.ca/en/alert-recall/nutribullet-600-and-900-series-personal-blending-cups-recalled-due-burn-and-laceration"
      }
     ],
     "Injuries": [
@@ -4245,6 +4245,6 @@
   ],
   "source": "api.fda.gov"
  },
- "fetched_at": "2026-12-12T00:34:10.662601+00:00",
+ "fetched_at": "2026-12-12T23:09:45.346985+00:00",
  "window_days": 14
 }
