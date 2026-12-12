@@ -1,0 +1,83 @@
+{
+ "fetched_at": "2026-12-12T00:34:10.662601+00:00",
+ "items": {
+  "astral-sh/ruff": {
+   "html_url": "https://github.com/astral-sh/ruff/releases/tag/0.17.7",
+   "name": "0.17.7",
+   "prerelease": false,
+   "published_at": "2026-12-10T16:25:04Z",
+   "tag_name": "0.17.7"
+  },
+  "astral-sh/uv": {
+   "html_url": "https://github.com/astral-sh/uv/releases/tag/0.13.14",
+   "name": "0.13.14",
+   "prerelease": false,
+   "published_at": "2026-12-10T15:16:26Z",
+   "tag_name": "0.13.14"
+  },
+  "denoland/deno": {
+   "html_url": "https://github.com/denoland/deno/releases/tag/v2.9.9",
+   "name": "v2.9.9",
+   "prerelease": false,
+   "published_at": "2026-12-09T10:38:30Z",
+   "tag_name": "v2.9.9"
+  },
+  "facebook/react": {
+   "html_url": "https://github.com/react/react/releases/tag/v19.3.1",
+   "name": "19.3.1 (October 14th, 2026)",
+   "prerelease": false,
+   "published_at": "2026-10-14T17:06:15Z",
+   "tag_name": "v19.3.1"
+  },
+  "ggml-org/llama.cpp": {
+   "html_url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1",
+   "name": "v1.1.1",
+   "prerelease": false,
+   "published_at": "2026-12-04T08:21:49Z",
+   "tag_name": "v1.1.1"
+  },
+  "microsoft/vscode": {
+   "html_url": "https://github.com/microsoft/vscode/releases/tag/1.150.0",
+   "name": "",
+   "prerelease": false,
+   "published_at": "2026-12-09T10:54:01Z",
+   "tag_name": "1.150.0"
+  },
+  "nodejs/node": {
+   "html_url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.3.0",
+   "name": "2026-12-09, Version 27.0.0-alpha.0.3.0 (Alpha), @aduh95",
+   "prerelease": false,
+   "published_at": "2026-12-09T23:40:36Z",
+   "tag_name": "v27.0.0-alpha.0.3.0"
+  },
+  "ollama/ollama": {
+   "html_url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
+   "name": "v0.40.22",
+   "prerelease": false,
+   "published_at": "2026-12-05T16:41:42Z",
+   "tag_name": "v0.40.22"
+  },
+  "oven-sh/bun": {
+   "html_url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.4.5",
+   "name": "Bun v1.4.5",
+   "prerelease": false,
+   "published_at": "2026-11-19T08:47:28Z",
+   "tag_name": "bun-v1.4.5"
+  },
+  "remotion-dev/remotion": {
+   "html_url": "https://github.com/remotion-dev/remotion/releases/tag/v4.0.549",
+   "name": "v4.0.549",
+   "prerelease": false,
+   "published_at": "2026-12-07T10:57:39Z",
+   "tag_name": "v4.0.549"
+  },
+  "vercel/next.js": {
+   "html_url": "https://github.com/vercel/next.js/releases/tag/v16.5.1",
+   "name": "",
+   "prerelease": false,
+   "published_at": "2026-12-10T14:06:53Z",
+   "tag_name": "v16.5.1"
+  }
+ },
+ "source": "api.github.com"
+}
