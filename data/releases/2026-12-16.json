@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T02:58:11.774175+00:00",
+ "fetched_at": "2026-12-16T18:00:15.407311+00:00",
  "items": {
   "astral-sh/ruff": {
    "html_url": "https://github.com/astral-sh/ruff/releases/tag/0.17.7",
@@ -9,11 +9,11 @@
    "tag_name": "0.17.7"
   },
   "astral-sh/uv": {
-   "html_url": "https://github.com/astral-sh/uv/releases/tag/0.13.15",
-   "name": "0.13.15",
+   "html_url": "https://github.com/astral-sh/uv/releases/tag/0.13.16",
+   "name": "0.13.16",
    "prerelease": false,
-   "published_at": "2026-12-12T10:36:16Z",
-   "tag_name": "0.13.15"
+   "published_at": "2026-12-16T03:51:36Z",
+   "tag_name": "0.13.16"
   },
   "denoland/deno": {
    "html_url": "https://github.com/denoland/deno/releases/tag/v2.9.9",
@@ -30,11 +30,11 @@
    "tag_name": "v19.3.1"
   },
   "ggml-org/llama.cpp": {
-   "html_url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1",
-   "name": "v1.1.1",
+   "html_url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0",
+   "name": "v1.2.0",
    "prerelease": false,
-   "published_at": "2026-12-04T08:21:49Z",
-   "tag_name": "v1.1.1"
+   "published_at": "2026-12-16T10:52:54Z",
+   "tag_name": "v1.2.0"
   },
   "microsoft/vscode": {
    "html_url": "https://github.com/microsoft/vscode/releases/tag/1.151.0",
